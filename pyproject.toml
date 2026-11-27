@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chunked-video-upload"
+version = "0.1.0"
+description = "Large video uploads in pieces under a proxy's body limit: resumable, checked with SHA-256 and ffprobe."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "ulliiiiiiiii" }]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+chunked-upload = "chunked_upload.__main__:main"
+
+[project.urls]
+Homepage = "https://github.com/ulliiiiiiiii/chunked-video-upload"
+
+[tool.setuptools]
+packages = ["chunked_upload"]
+
+[tool.setuptools.package-data]
+chunked_upload = ["static/*"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

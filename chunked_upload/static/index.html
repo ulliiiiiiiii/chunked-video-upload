@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Upload a video</title>
+  <style>
+    body { font: 16px/1.45 system-ui, sans-serif; max-width: 560px; margin: 40px auto; padding: 0 16px; color: #1d2330; }
+    progress { width: 100%; height: 14px; }
+    #log { color: #5d6675; white-space: pre-wrap; font-size: 0.9rem; }
+  </style>
+  <script src="/upload.js" defer></script>
+</head>
+<body>
+  <h1>Upload a video</h1>
+  <p><input type="file" id="file" accept="video/*"></p>
+  <progress id="bar" value="0" max="1"></progress>
+  <p id="log"></p>
+</body>
+</html>
